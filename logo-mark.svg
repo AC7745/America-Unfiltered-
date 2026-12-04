@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 1000" role="img" aria-label="America Unfiltered logo — a house with flag stripes and stars">
+  <title>America Unfiltered — house mark</title>
+  <defs>
+    <clipPath id="roof">
+      <path d="M500 38 L928 398 L928 628 Q928 632 920 632 L500 298 L80 632 Q72 632 72 628 L72 398 Z"/>
+    </clipPath>
+    <path id="star" d="M0 -52 L15 -16 L53 -16 L22 7 L33 45 L0 22 L-33 45 L-22 7 L-53 -16 L-15 -16 Z"/>
+  </defs>
+  <!-- Navy field, matching the PNG logo (#16294d) -->
+  <rect x="0" y="0" width="1000" height="1000" rx="82" fill="#16294d"/>
+  <!-- Striped roof: red base, gold stripes, clipped to the chevron band -->
+  <g clip-path="url(#roof)">
+    <rect x="0" y="0" width="1000" height="1000" fill="#c1272d"/>
+    <rect x="0" y="168" width="1000" height="72" fill="#e8a90c"/>
+    <rect x="0" y="312" width="1000" height="72" fill="#e8a90c"/>
+    <rect x="0" y="456" width="1000" height="72" fill="#e8a90c"/>
+  </g>
+  <!-- Inner house body (same navy as the field, defined by the roof above and the star bar below) -->
+  <path d="M500 298 L920 632 L920 862 L80 862 L80 632 Z" fill="#16294d"/>
+  <!-- Gold star in the gable -->
+  <use href="#star" transform="translate(500 432)" fill="#e8a90c"/>
+  <!-- Gold door -->
+  <rect x="428" y="618" width="144" height="244" rx="10" fill="#e8a90c"/>
+  <circle cx="540" cy="748" r="16" fill="none" stroke="#16294d" stroke-width="7"/>
+  <!-- Gold windows, 2 x 2 each side -->
+  <g fill="#e8a90c">
+    <rect x="132" y="698" width="62" height="62" rx="4"/><rect x="206" y="698" width="62" height="62" rx="4"/>
+    <rect x="132" y="772" width="62" height="62" rx="4"/><rect x="206" y="772" width="62" height="62" rx="4"/>
+    <rect x="732" y="698" width="62" height="62" rx="4"/><rect x="806" y="698" width="62" height="62" rx="4"/>
+    <rect x="732" y="772" width="62" height="62" rx="4"/><rect x="806" y="772" width="62" height="62" rx="4"/>
+  </g>
+  <!-- Blue star bar along the base -->
+  <path d="M80 862 L920 862 L920 898 Q920 962 856 962 L144 962 Q80 962 80 898 Z" fill="#1d3a6e"/>
+  <g fill="#e8a90c">
+    <use href="#star" transform="translate(190 912) scale(0.85)" fill="#e8a90c"/>
+    <use href="#star" transform="translate(345 912) scale(0.85)" fill="#e8a90c"/>
+    <use href="#star" transform="translate(500 912) scale(0.85)" fill="#e8a90c"/>
+    <use href="#star" transform="translate(655 912) scale(0.85)" fill="#e8a90c"/>
+    <use href="#star" transform="translate(810 912) scale(0.85)" fill="#e8a90c"/>
+  </g>
+</svg>

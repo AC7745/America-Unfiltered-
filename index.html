@@ -5,7 +5,9 @@
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
 <meta name="color-scheme" content="light dark" />
 <meta name="description" content="America Unfiltered — the landlord review platform where tenants search landlords, leave reviews and ratings, and back up their stories with photo evidence. Reviews are saved to a public database — everyone sees them." />
-<link rel="icon" href="data:," />
+<link rel="icon" type="image/svg+xml" href="logo-mark.svg" />
+<!-- PNG favicon / apple-touch-icon / og:image return with the PNG logo files once they are uploaded; the SVG mark above is the live header + favicon until then. -->
+<meta property="og:title" content="America Unfiltered — Landlord Reviews by Tenants" />
 <title>America Unfiltered — Landlord Reviews by Tenants</title>
 <style>
   :root {
@@ -178,6 +180,8 @@
     .rent-again { margin-left: 0; }
     section { padding: 36px 0; }
   }
+
+  .brand-mark{width:76px;height:76px;border-radius:18px;box-shadow:var(--shadow);display:block;margin-bottom:14px}
 </style>
 <link rel="preconnect" href="https://fonts.googleapis.com" />
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
@@ -188,6 +192,7 @@
 <header class="hero">
   <div class="stripes" aria-hidden="true"><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span></div>
   <div class="wrap hero-inner">
+    <img class="brand-mark" src="logo-mark.svg" alt="America Unfiltered logo — a house with flag stripes and stars" width="76" height="76" />
     <p class="flagline">America Unfiltered 🇺🇸 · Landlord reviews by tenants</p>
     <h1>Give landlords a record. <span class="accent">Written by tenants.</span></h1>
     <p class="lede">Before you sign a lease, read the people who lived there before you. Search landlords, rate them on the things that actually matter, and back your story up with photos. Every review you post here is saved to the public database — everyone sees it.</p>
